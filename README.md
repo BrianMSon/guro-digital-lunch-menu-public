@@ -1,1 +1,1 @@
-# guro-digital-lunch-menu
+# guro-digital-lunch-menu-public
